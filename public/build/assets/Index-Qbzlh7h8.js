@@ -1,0 +1,1 @@
+import{t as e}from"./PublicLayout-C332YHD8.js";import t from"./Hero-BsFPJaAm.js";import n from"./Body-Bx1-xODm.js";import{t as r}from"./app-CY_sZY8l.js";var i=r();function a(){return(0,i.jsxs)(e,{children:[(0,i.jsx)(t,{}),(0,i.jsx)(n,{})]})}export{a as default};

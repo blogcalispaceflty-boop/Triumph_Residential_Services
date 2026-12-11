@@ -39,7 +39,7 @@ const HERO = {
     },
 };
 
-const serviceImage = (name) => `/images/services/web/${name}`;
+const serviceImage = (name) => `/images/services/Web/${name}`;
 
 const cards = [
     {
