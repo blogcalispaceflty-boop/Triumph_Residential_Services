@@ -73,7 +73,9 @@ export default function Footer() {
         };
         document.addEventListener("pointerdown", close);
         document.addEventListener("keydown", close);
-        return () => {
+        const activeSocials = socials.filter((social) => social.url);
+
+    return () => {
             document.removeEventListener("pointerdown", close);
             document.removeEventListener("keydown", close);
         };
@@ -98,6 +100,8 @@ export default function Footer() {
         .join(", ");
 
     const mapUrl = mapQuery ? `https://maps.google.com/?q=${encodeURIComponent(mapQuery)}` : null;
+
+    const activeSocials = socials.filter((social) => social.url);
 
     return (
         <footer className="bg-primary text-background relative isolate overflow-hidden">
@@ -136,7 +140,10 @@ export default function Footer() {
                     <span className="bg-background/25 h-px flex-1" />
                 </div>
 
-                <div className="grid grid-cols-2 gap-x-4 gap-y-6 border-b border-background/25 pb-8 sm:gap-x-8 sm:gap-y-10 sm:pb-12 lg:grid-cols-3 xl:grid-cols-[1.25fr_1.25fr_0.7fr_0.9fr_1.2fr] xl:gap-7">
+                <div
+                    className={`grid grid-cols-2 gap-x-4 gap-y-6 border-b border-background/25 pb-8 sm:gap-x-8 sm:gap-y-10 sm:pb-12 lg:grid-cols-3 xl:gap-8 ${
+                        activeSocials.length > 0 ? "xl:grid-cols-[1.25fr_1.25fr_0.7fr_0.9fr_1.2fr]" : "xl:grid-cols-[1.35fr_1.3fr_0.85fr_1.25fr]"
+                    }`}>
                     <div className="col-span-2 min-w-0 lg:col-span-1">
                         <Link href={APP_CONFIG.HOME_URL} className="inline-flex items-center" aria-label="Go to home">
                             {APP_CONFIG.DARKLOGO ? (
@@ -257,13 +264,12 @@ export default function Footer() {
                         </ul>
                     </div>
 
-                    <div className="col-span-1 min-w-0">
-                        <h3 className="mb-3 sm:mb-5 border-background/20 pb-2 sm:pb-3 font-serif text-[17px] sm:text-xl font-semibold tracking-wide text-background border-b italic">Resources</h3>
+                    {activeSocials.length > 0 && (
+                        <div className="col-span-1 min-w-0">
+                            <h3 className="mb-3 sm:mb-5 border-background/20 pb-2 sm:pb-3 font-serif text-[17px] sm:text-xl font-semibold tracking-wide text-background border-b italic">Resources</h3>
 
-                        <div className="space-y-1.5 sm:space-y-2">
-                            {socials
-                                .filter((social) => social.url)
-                                .map((social) => (
+                            <div className="space-y-1.5 sm:space-y-2">
+                                {activeSocials.map((social) => (
                                     <a
                                         key={social.label}
                                         href={social.url}
@@ -281,10 +287,14 @@ export default function Footer() {
                                         <ArrowRight size={13} className="group-hover:translate-x-1 ml-auto hidden sm:block opacity-0 transition-all group-hover:opacity-100" />
                                     </a>
                                 ))}
+                            </div>
                         </div>
-                    </div>
+                    )}
 
-                    <div className="col-span-1 min-w-0 border-white/15 bg-white/[0.06] p-3 sm:p-5 rounded-[18px] sm:rounded-[24px] border backdrop-blur-[2px]">
+                    <div
+                        className={`${
+                            activeSocials.length > 0 ? "col-span-1" : "col-span-2 lg:col-span-1"
+                        } min-w-0 border-white/15 bg-white/[0.06] p-3.5 sm:p-5 rounded-[18px] sm:rounded-[24px] border backdrop-blur-[2px]`}>
                         <h3 className="mb-2.5 sm:mb-5 border-background/20 pb-2 sm:pb-3 font-serif text-[16px] sm:text-xl font-semibold tracking-wide text-background border-b italic">Get In Touch</h3>
 
                         <p className="text-background/80 sm:text-[12px] sm:leading-[1.9] max-w-[260px] text-[10.5px] leading-[1.55]">

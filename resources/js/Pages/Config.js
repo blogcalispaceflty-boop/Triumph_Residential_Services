@@ -37,11 +37,11 @@ const APP_CONFIG = {
     // Interests for form dropdown
     INTERESTS: ["Scheduling a Tour", "Studio Availability", "1-Bedroom Availability", "2-Bedroom Availability", "Current Resident Support", "General Inquiry"],
 
-    FACEBOOK: "https://www.facebook.com/excelresidential",
-    INSTAGRAM: "https://www.instagram.com/excel_residential",
-    TWITTER: "https://x.com/JoganiPinkal",
-    LINKEDIN: "https://www.linkedin.com/company/excel-residential-services-inc",
-    YOUTUBE: "https://www.youtube.com/@ExcelResidntial",
+    FACEBOOK: "",
+    INSTAGRAM: "",
+    TWITTER: "",
+    LINKEDIN: "",
+    YOUTUBE: "",
 };
 
 export default APP_CONFIG;
