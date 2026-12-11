@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navkar Properties | Find Your Dream Space</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#054629',
+                        lightgreen: '#e9f5ea',
+                        gold: '#bf9262',
+                        brown: '#875c49'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(
+                90deg,
+                rgba(5, 70, 41, 0.98) 0%,
+                rgba(5, 70, 41, 0.90) 28%,
+                rgba(5, 70, 41, 0.50) 48%,
+                rgba(5, 70, 41, 0.05) 100%
+            );
+        }
+
+        .property-card {
+            transition: all 0.3s ease;
+        }
+
+        .property-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(5, 70, 41, 0.12);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="max-w-[1500px] mx-auto px-6 lg:px-12">
+            <div class="flex items-center justify-between h-20">
+
+                <!-- LOGO -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl bg-lightgreen flex items-center justify-center">
+                        <svg class="w-9 h-9 text-primary" fill="none"
+                            stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path d="M3 11L12 3L21 11V21H14V14H10V21H3V11Z"/>
+                            <path d="M7 15C9 13 11 13 13 15C11 18 9 18 7 15Z"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-extrabold text-primary">
+                            Navkar <span class="text-brown">Properties</span>
+                        </h1>
+                        <p class="text-xs md:text-sm text-gray-600">
+                            Find Your Dream Space
+                        </p>
+                    </div>
+                </a>
+
+                <!-- DESKTOP MENU -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#" class="bg-primary text-white px-7 py-3 rounded-full font-semibold">
+                        Home
+                    </a>
+                    <a href="#properties" class="font-semibold hover:text-brown">
+                        Properties
+                    </a>
+                    <a href="#about" class="font-semibold hover:text-brown">
+                        About Us
+                    </a>
+                    <a href="#services" class="font-semibold hover:text-brown">
+                        Services
+                    </a>
+                    <a href="#contact" class="font-semibold hover:text-brown">
+                        Contact
+                    </a>
+                </nav>
+
+                <!-- RIGHT ACTION -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="tel:+919876543210"
+                        class="font-bold text-primary">
+                        ☎ +91 98765 43210
+                    </a>
+
+                    <a href="#contact"
+                        class="bg-brown hover:bg-primary text-white px-6 py-3 rounded-full font-semibold transition">
+                        Schedule Visit
+                    </a>
+                </div>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button id="menuBtn" class="lg:hidden text-primary text-3xl">
+                    ☰
+                </button>
+            </div>
+
+            <!-- MOBILE MENU -->
+            <nav id="mobileMenu" class="hidden lg:hidden pb-5 space-y-4">
+                <a href="#" class="block text-primary font-semibold">Home</a>
+                <a href="#properties" class="block">Properties</a>
+                <a href="#about" class="block">About Us</a>
+                <a href="#services" class="block">Services</a>
+                <a href="#contact" class="block">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[520px] lg:min-h-[465px] flex items-center overflow-hidden">
+
+        <!-- BACKGROUND IMAGE -->
+        <div class="absolute inset-0">
+            <img
+                src="images/property-building.jpg"
+                alt="Residential Property"
+                class="w-full h-full object-cover object-center"
+            />
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <!-- HERO CONTENT -->
+        <div class="relative z-10 max-w-[1500px] w-full mx-auto px-6 lg:px-14 py-16">
+
+            <div class="max-w-xl text-white">
+
+                <p class="uppercase tracking-[3px] text-sm md:text-base mb-4">
+                    Premium Residential Property
+                </p>
+
+                <h2 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight">
+                    Your Dream Home
+                    <span class="block text-gold">Awaits</span>
+                </h2>
+
+                <p class="text-lg md:text-xl mt-5 leading-relaxed max-w-lg">
+                    Spacious, Vastu Compliant & Well-Connected
+                    Property in the Heart of the City.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-7">
+
+                    <a href="#properties"
+                        class="bg-gold hover:bg-white hover:text-primary text-white px-8 py-4 rounded-full font-bold transition">
+                        Explore Property →
+                    </a>
+
+                    <a href="#about"
+                        class="border-2 border-white hover:bg-white hover:text-primary px-8 py-4 rounded-full font-semibold transition">
+                        ▶ View Video
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- LOCATION BADGE -->
+        <div class="absolute bottom-8 right-8 hidden md:flex items-center gap-3 bg-white rounded-full px-6 py-4 shadow-xl">
+            <span class="text-3xl text-gold">📍</span>
+            <div>
+                <h3 class="font-bold text-primary">Prime Location</h3>
+                <p class="text-sm text-gray-600">Easy Connectivity</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURES STRIP -->
+    <section id="services" class="bg-lightgreen py-7">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+                <div class="flex items-center justify-center gap-3">
+                    <span class="text-3xl text-primary">⌂</span>
+                    <span class="font-bold text-primary">Spacious Property</span>
+                </div>
+
+                <div class="flex items-center justify-center gap-3">
+                    <span class="text-3xl text-primary">✓</span>
+                    <span class="font-bold text-primary">Secure & Safe</span>
+                </div>
+
+                <div class="flex items-center justify-center gap-3">
+                    <span class="text-3xl text-primary">📍</span>
+                    <span class="font-bold text-primary">Prime Location</span>
+                </div>
+
+                <div class="flex items-center justify-center gap-3">
+                    <span class="text-3xl text-primary">🤝</span>
+                    <span class="font-bold text-primary">Trusted Service</span>
+                </div>
+
+                <div class="flex items-center justify-center gap-3">
+                    <span class="text-3xl text-primary">♧</span>
+                    <span class="font-bold text-primary">24/7 Support</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROPERTY HIGHLIGHTS -->
+    <section id="properties" class="py-16 bg-white">
+
+        <div class="max-w-[1500px] mx-auto px-6 lg:px-10">
+
+            <!-- SECTION TITLE -->
+            <div class="text-center mb-10">
+                <div class="flex items-center justify-center gap-6">
+                    <div class="hidden sm:block w-24 h-[2px] bg-gold"></div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-primary">
+                        Property Highlights
+                    </h2>
+                    <div class="hidden sm:block w-24 h-[2px] bg-gold"></div>
+                </div>
+
+                <p class="text-lg md:text-xl text-primary mt-3">
+                    A Perfect Blend of Comfort, Convenience & Value
+                </p>
+            </div>
+
+
+            <!-- PROPERTY CARDS + ACTIONS -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5">
+
+                <!-- PROPERTY TYPE -->
+                <div class="property-card lg:col-span-1 bg-white rounded-3xl shadow-lg border border-gray-100 p-5 flex items-center gap-4">
+                    <div class="w-14 h-14 shrink-0 bg-lightgreen rounded-full flex items-center justify-center text-2xl text-primary">
+                        🏠
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-sm">Property Type</p>
+                        <h3 class="font-extrabold text-lg text-gray-900">Residential</h3>
+                    </div>
+                </div>
+
+                <!-- AREA -->
+                <div class="property-card lg:col-span-1 bg-white rounded-3xl shadow-lg border border-gray-100 p-5 flex items-center gap-4">
+                    <div class="w-14 h-14 shrink-0 bg-lightgreen rounded-full flex items-center justify-center text-2xl text-primary">
+                        ▣
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-sm">Built-up Area</p>
+                        <h3 class="font-extrabold text-lg text-gray-900">2500 Sq.Ft.</h3>
+                    </div>
+                </div>
+
+                <!-- BEDROOMS -->
+                <div class="property-card lg:col-span-1 bg-white rounded-3xl shadow-lg border border-gray-100 p-5 flex items-center gap-4">
+                    <div class="w-14 h-14 shrink-0 bg-lightgreen rounded-full flex items-center justify-center text-2xl text-primary">
+                        🛏
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-sm">Bedrooms</p>
+                        <h3 class="font-extrabold text-lg text-gray-900">4 BHK</h3>
+                    </div>
+                </div>
+
+                <!-- BATHROOMS -->
+                <div class="property-card lg:col-span-1 bg-white rounded-3xl shadow-lg border border-gray-100 p-5 flex items-center gap-4">
+                    <div class="w-14 h-14 shrink-0 bg-lightgreen rounded-full flex items-center justify-center text-2xl text-primary">
+                        🚿
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-sm">Bathrooms</p>
+                        <h3 class="font-extrabold text-lg text-gray-900">4</h3>
+                    </div>
+                </div>
+
+                <!-- LOCATION -->
+                <div class="property-card lg:col-span-1 bg-white rounded-3xl shadow-lg border border-gray-100 p-5 flex items-center gap-4">
+                    <div class="w-14 h-14 shrink-0 bg-lightgreen rounded-full flex items-center justify-center text-2xl text-primary">
+                        📍
+                    </div>
+                    <div>
+                        <p class="text-gray-500 text-sm">Location</p>
+                        <h3 class="font-extrabold text-lg text-gray-900">Prime Area</h3>
+                    </div>
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="lg:col-span-1 flex flex-col gap-3 justify-center">
+                    <a href="#contact"
+                        class="text-center bg-brown hover:bg-primary text-white py-4 px-5 rounded-full font-bold transition">
+                        Book a Visit →
+                    </a>
+
+                    <a href="#contact"
+                        class="text-center border-2 border-primary hover:bg-primary hover:text-white text-primary py-3 px-5 rounded-full font-bold transition">
+                        ☎ Contact Us
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="bg-lightgreen py-20">
+        <div class="max-w-[1300px] mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+                <img
+                    src="images/property-building.jpg"
+                    alt="Our Residential Property"
+                    class="rounded-3xl shadow-xl w-full h-[350px] object-cover"
+                />
+            </div>
+
+            <div>
+                <p class="text-brown font-bold uppercase tracking-widest mb-3">
+                    About Our Property
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-extrabold text-primary leading-tight">
+                    Experience Comfortable Living With Premium Facilities
+                </h2>
+
+                <p class="text-gray-600 mt-5 leading-8">
+                    Discover a perfect residential space designed for comfort,
+                    convenience and modern living. Enjoy spacious interiors,
+                    a peaceful environment and excellent connectivity.
+                </p>
+
+                <a href="#contact"
+                    class="inline-block mt-7 bg-primary hover:bg-brown text-white px-8 py-4 rounded-full font-bold transition">
+                    Know More →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="bg-primary py-16">
+        <div class="max-w-5xl mx-auto px-6 text-center text-white">
+
+            <p class="uppercase tracking-widest text-gold font-semibold">
+                Let's Find Your Dream Home
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-extrabold mt-4">
+                Ready To Visit Your New Home?
+            </h2>
+
+            <p class="text-gray-200 mt-5">
+                Contact our property team to schedule a personal visit.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 mt-8">
+                <a href="tel:+919876543210"
+                    class="bg-gold hover:bg-white hover:text-primary text-white px-8 py-4 rounded-full font-bold transition">
+                    ☎ Call Now
+                </a>
+
+                <a href="mailto:info@example.com"
+                    class="border-2 border-white hover:bg-white hover:text-primary px-8 py-4 rounded-full font-bold transition">
+                    Send Enquiry
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#03351f] text-white py-7">
+        <div class="max-w-[1400px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <h2 class="text-xl font-bold">
+                Navkar <span class="text-gold">Properties</span>
+            </h2>
+
+            <p class="text-sm text-gray-300">
+                © 2026 Navkar Properties. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- MOBILE MENU SCRIPT -->
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>

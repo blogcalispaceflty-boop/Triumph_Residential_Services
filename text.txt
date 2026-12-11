@@ -1,0 +1,82 @@
+Create a professional, modern, and visually appealing website color theme.
+
+First, establish these **6 core brand colors** based on the website's purpose, industry, branding, and desired visual identity:
+
+1. `primary` – Main brand color
+2. `secondary` – Supporting brand color
+3. `accent` – Highlight and emphasis color
+4. `background` – Main website background
+5. `heading` – Heading and title color
+6. `text` – Body text color
+
+Based on these 6 core colors, generate 4 harmonious derived variants:
+
+7. `primaryLight` – A lighter variation of the primary color, suitable for hover backgrounds and subtle highlights use like a primary/10,primary/20..primary/90.
+8. `primaryDark` – A darker variation of the primary color, suitable for button hover states and active elements use like a primary/10,primary/20..primary/90.
+9. `surface` – A suitable background variation for cards, modals, containers, and elevated sections use like a background/10,background/20..background/90.
+10. `border` – A subtle color derived from the background or secondary palette for borders, dividers, and outlines use like a background/10,background/20..background/90.
+
+**Important Guidelines:**
+- All 10 colors must work together harmoniously.
+- Maintain excellent contrast and readability.
+- Ensure the palette feels premium, modern, and professional.
+- Avoid random or unrelated colors.
+- Keep primaryLight and primaryDark directly related to primary.
+- Keep surface and border consistent with the overall background theme.
+- Choose colors according to the website's industry and visual identity.
+- Ensure the palette works for both large sections and small UI components.
+ 
+**Layout & Content Width Guidelines:**
+
+- The website body and main content area should use a responsive, fluid width with `max-width: auto` behavior.
+- On desktop and larger screens, the main content should generally occupy approximately **80–90vw** of the viewport width.
+- Keep the content centered with `margin-inline: auto`.
+- Maintain appropriate horizontal padding on smaller screens so content never touches the screen edges.
+- Avoid unnecessarily narrow content containers or excessive empty space.
+- Ensure the layout adapts smoothly across mobile, tablet, laptop, and desktop screen sizes.
+
+
+second prompt
+Use ONLY the following 6 core color keys in the Tailwind CSS configuration:
+
+- `primary`
+- `secondary`
+- `accent`
+- `background`
+- `heading`
+- `text`
+
+Do NOT create additional color keys such as `primaryLight`, `primaryDark`, `surface`, or `border`.
+
+Instead, generate all lighter, darker, surface, and border variations dynamically using Tailwind CSS opacity utilities and combinations of the existing 6 colors with white (`white`) and black (`black`).
+
+**Color Usage Rules:**
+
+1. Primary Light:
+   - Use `bg-primary/10` through `bg-primary/90`.
+   - For lighter variations, combine primary with white using opacity utilities.
+
+2. Primary Dark:
+   - Use primary with black overlays or appropriate opacity combinations.
+   - Use `hover:bg-primary/90` for button hover states where suitable.
+
+3. Surface:
+   - Use `bg-background`, `bg-white/80`, or `bg-black/5`, depending on the background theme.
+   - Use these for cards, modals, containers and elevated sections.
+
+4. Border:
+   - Use `border-background/20`, `border-secondary/20`, `border-primary/20`, or suitable opacity variations.
+   - Use these for cards, inputs, dividers and outlines.
+
+**Important:**
+- Keep exactly 6 color keys in the configuration.
+- Do not generate additional HEX color variables.
+- Use Tailwind opacity utilities (`/10` to `/90`) wherever possible.
+- Use `white` and `black` directly for subtle light and dark overlays.
+- Maintain brand consistency, contrast and readability.
+- Provide practical JSX examples showing how to use these combinations.
+
+
+
+
+or for popu alerts which color is universal that use 

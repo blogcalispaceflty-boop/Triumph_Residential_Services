@@ -1,0 +1,209 @@
+
+1)comman components
+
+   Component	                          Content / Elements
+   Announcement bar	                    Leasing announcement, phone, email, office hours
+   Navbar	                             Logo, 6 navigation links, primary CTA
+   Mobile navbar	                       Logo, hamburger button, mobile menu
+   Breadcrumb	                          Home / Current Page
+   Floating buttons	                    Call Now, Back to Top
+   Global CTA	                          Heading, description, 1–2 buttons
+   Footer	                             Logo, description, links, contact, office hours
+   Bottom footer	                       Copyright, privacy policy, accessibility, Equal Housing Opportunity
+
+
+2)Global button types
+
+   Button type	         Example	            Usage
+   Schedule a Tour	   Primary button	      Main action
+   Explore Apartments	Secondary button	   Alternative action
+   View Floor Plans	   Accent button        Highlights
+   Learn More	         Text button	         Card links
+   Icon button	         Sliders, cards
+   One Bedroom	         Filter button	      Gallery, amenities, blogs
+
+
+3)Home Page
+
+   No.	Section	               Content	                                             Cards	      Buttons
+   01	   Announcement bar	      Offers, leasing information	                         —	           1
+   02	   Navbar	               Logo and navigation	                                  —	           1
+   03	   Hero	                  Main heading, description, property image, location	 —	           2
+   04	   Property highlights	   Bedrooms, area, location, features	                   3–4	        0
+   05	   Welcome / About	      Introduction, property images	                         1–2	        1
+   06	   Floor plans	            Bedrooms, bathrooms, sqft, image	                      2–4	        1 per card
+   07	   Amenities preview	      Community and apartment features	                      6–8	        1
+   08	   Gallery preview	      Property and interior images	                         4–6	        1
+   09	   Neighborhood	         Schools, shopping, parks, transportation	             4–6	        1
+   10	   Why choose us	         Benefits of living at property	                      3–4	        0
+   11	   Testimonials	         Genuine resident reviews, if available	                3	           0–2
+   12	   Latest blogs	         Image, title, category, date	                         3	           1 per card + View All
+   13	   Schedule a tour	      Inquiry form, contact details	                         1	           1
+   14	   CTA	                  Leasing invitation	                                  —	           2
+   15	   Footer	               Global footer	                                        —	           —
+
+   Home page card types
+      - Property highlight cards
+      - Floor plan image cards
+      - Amenity icon cards
+      - Gallery image cards
+      - Neighborhood location cards
+      - Benefit cards
+      - Testimonial cards
+      - Blog preview cards
+
+4)About Page
+
+      No.	   Section	                  Content	                                Cards	      Buttons
+      01	      Hero	                     About heading, description, image	       —	         0–1
+      02	      Property introduction	   Community overview, images	                1–2	      1
+      03	      Property statistics	      Bedrooms, size, community features	       3–4	      0
+      04	      Our story	               Property information and philosophy    	 —	         0
+      05	      Our values	               Comfort, quality, convenience, community	 3–4	      0
+      06	      Lifestyle	               Living experience, images	                2–3	      1
+      07	      Why choose us	            Property advantages	                      4–6	      0
+      08	      Management	               Management information, resident support	 1–2	      1
+      09	      Location overview	         Address, neighborhood description	       1	         1
+      10	      CTA	                     Schedule a visit	                         —	         2
+      11	      Footer	                  Global footer	                            —	         —
+
+      Card types: Image and text cards, statistics cards, value cards, feature cards, management cards.
+
+
+
+5)Amenities Page
+
+   No.	   Section	                  Content	                                 Cards  	Buttons
+   01	      Hero	                     Amenities heading, description, image	    —	      0–1
+   02	      Introduction	            Living experience and facilities	          —	      0
+   03	      Category filters	         All, Community, Apartment	                —	      3
+   04	      Community amenities	      Parking, laundry, gated access, etc.	    6–12	   0
+   05	      Apartment features	      Kitchen, storage, interiors, etc.	       6–12	   0
+   06	      Featured amenity	         Large image with description	             1–2	   1
+   07	      Lifestyle highlights	      Comfort and convenience	                   3–4	   0
+   08	      Utility information	      Owner-paid and tenant-paid, if applicable  2	      0
+   09	      FAQ	                     Amenities-related questions	             4–6	   Accordion
+   10	      CTA	                     Schedule a tour	                         —	      1–2
+   11	      Footer	                  Global footer	                            —	      —
+
+   Card types: Icon cards, image cards, horizontal feature cards, checklist cards, utility cards, accordion cards.
+
+
+6)Gallery Page
+   No.	   Section	         Content	                                 Cards	            Buttons
+   01	      Hero	Gallery     heading, description, image	            —	               0
+   02	      Introduction	   Short gallery description	               —	               0
+   03	      Category filters	Exterior, interiors, bedrooms, community	—	               4–6
+   04	      Layout switch	   Grid, masonry or slider	                  —	               2–3
+   05	      Image gallery	   Property photographs	                     9–12 initially	   1 per image
+   06	      Lightbox modal	   Full-size image, caption, image counter	1	               3–4
+   07	      Pagination	      Load more or page navigation	            —	               1
+   08	      Virtual tour	   Video or virtual tour, if available	      1	               1
+   09	      CTA	            Visit the property	                     —	               2
+   10	      Footer	         Global footer	                           —	               —
+
+   Card types: Image cards, masonry cards, album cards, slider cards, video cards.
+
+   Gallery controls: Previous, next, close, fullscreen, grid view, slider view, category filter, load more.
+
+
+
+7)Blog Page
+   No.	Section	         Content	                                 Cards	   Buttons
+   01	   Hero	            Blog heading and description	            —	      0
+   02	   Search bar	      Search blog posts	                        —	      1
+   03	   Categories	      Lifestyle, community, news, tips	         —	      4–6
+   04	   Featured blog	   Large image, title, description, date	   1	      1
+   05	   Latest articles	Image, title, excerpt, author, date	      6–9	   1 per card
+   06	   Popular posts	   Most-read articles, if tracked	         3–4	   1 per card
+   07	   Pagination	      Previous, next, page numbers	            —	      Dynamic
+   08	   Newsletter	      Email subscription, if supported	         1	      1
+   09	   CTA	            Explore apartment community	            —	      1–2
+   10	   Footer	         Global footer	                           —	      —
+
+   Blog details page
+   Section	            Content
+   Breadcrumb	         Home / Blog / Article
+   Article header	      Title, category, date, author
+   Featured image	      Full-width article image
+   Article body	      Headings, paragraphs, images, lists, quotes
+   Share buttons	      Facebook, LinkedIn, Copy Link
+   Table of contents	   For long articles
+   Related articles	   3 blog cards
+   Navigation	         Previous article, next article, back to blog
+   CTA	               Schedule a Tour
+   Footer	            Global footer
+
+   Card types: Featured blog cards, standard blog cards, horizontal article cards, related article cards, category badges.
+
+
+8)Contact Page
+   No.	Section	               Content	                              Cards	   Buttons
+   01	   Hero	                  Contact heading, description, image	   —	      0
+   02	   Contact highlights	   Phone, email, location, hours	         4	      3 linked actions
+   03	   Contact form	         Inquiry fields and message	            1	      1
+   04	   Leasing office	         Address, contact details	            1	      1–2
+   05	   Office hours	         Weekday and weekend timings	         1	      0
+   06	   Schedule a tour	      Date, time and apartment preference	   1	      1
+   07	   Interactive map	      Permanent property marker	            1	      Map controls
+   08	   Nearby locations	      Shopping, schools, parks, transport	   4–6	   4–6 filters
+   09	   FAQ	                  Leasing and contact questions	         4–6	   Accordion
+   10	   CTA	                  Call or email leasing team	            —	      2
+   11	   Footer	               Global footer	                        —	      —
+
+
+9)CTA Section Types
+   CTA type	            Buttons	   Suitable pages
+   Solid background	   1–2	      All pages
+   Split content	      1–2	      Home, About
+   Minimal editorial    1	         Gallery, Blog
+   Curved SVG	         1–2	      Home, Amenities
+   Contact CTA	         2	         Contact, About
+   Image background	   1–2	      Home, Gallery
+   Floating CTA	      1	         All pages
+   Tour booking CTA	   1	         Home, Contact
+
+10)Footer Structure
+   Footer area	                  Elements
+   Column 01 — Brand	            Logo, description, social icons
+   Column 02 — Quick links	      All six main pages
+   Column 03 — Contact	         Address, phone, email, directions
+   Column 04 — Office hours	   Monday–Friday, Saturday, Sunday
+   Management	                  Managed by Excel Residential Services, where applicable
+   Legal information	            Privacy policy, accessibility, terms
+   Housing information	         Equal Housing Opportunity
+   Bottom bar	                  Copyright
+   Decorations	                  SVG waves, architectural outlines, curves
+
+
+11)Complete Reusable Card Library
+
+   Card design          style	Structure
+   Standard card	      Image + title + description + button
+   Icon card	         Icon + title + short description
+   Horizontal card	   Left image + right content
+   Editorial card	      Large number + heading + text
+   Bordered card	      Border + content + icon
+   Minimal card	      Heading + text, without border
+   Architectural card	Arched image + content
+   Blob card	         Organic SVG shape + image
+   Statistics card	   Large number + label
+   Interactive card	   Hover animation + action
+   Checklist card	      Heading + check icons + features
+   Accordion card	      Question + expandable content
+
+
+12)SVG & Decorative Design Elements
+   Curved Edge
+   Arch Shape
+   Wave Shape
+   Organic Blob
+   Architectural Lines
+   Concentric Circles
+   Diagonal Shape
+   Rounded Corner
+   Geometric Grid
+   Leaf Pattern
+   Corner Accent
+   Contour Lines
+
